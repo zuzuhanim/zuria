@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <title>Happy Birthday ❤️</title>
+
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+
+    <!-- jQuery Mobile -->
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body{
+            background: linear-gradient(to bottom right, #ffb6c1, #ffc0cb);
+            color: white;
+        }
+
+        .hero{
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero h2{
+            font-size: 45px;
+            font-weight: bold;
+        }
+
+        .hero p{
+            font-size: 18px;
+        }
+
+        .birthday-img{
+            width: 220px;
+            border-radius: 20px;
+            margin-top: 20px;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+        }
+
+        .custom-btn{
+            background: white !important;
+            color: #ff4f81 !important;
+            border-radius: 30px !important;
+            border: none !important;
+            margin-top: 15px !important;
+            font-weight: bold !important;
+        }
+
+        .custom-btn:hover{
+            background: #ff4f81 !important;
+            color: white !important;
+        }
+
+        .card-box{
+            background: rgba(255,255,255,0.15);
+            padding: 25px;
+            border-radius: 25px;
+            margin: 20px;
+            box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .memory-img{
+    width: 100%;
+    height: 1500px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+        .footer-text{
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        /* Cake Section */
+
+.cake-container{
+    position: relative;
+    margin-top: 40px;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.candle{
+    width:20px;
+    height:80px;
+    background:white;
+    border-radius:10px;
+    position:relative;
+}
+
+.flame{
+    width:25px;
+    height:25px;
+    background:gold;
+    border-radius:50%;
+    position:absolute;
+    top:-25px;
+    left:-3px;
+    box-shadow:0 0 20px orange;
+    animation:flicker 0.3s infinite;
+}
+
+@keyframes flicker{
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.1);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+}
+
+.cake{
+    width:220px;
+    height:120px;
+    background:#ff69b4;
+    border-radius:20px;
+    margin-top:10px;
+    position:relative;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+.icing{
+    width:220px;
+    height:35px;
+    background:white;
+    border-radius:20px 20px 10px 10px;
+    position:absolute;
+    top:0;
+}
+
+.birthday-img{
+    width: 100%;
+    max-width: 380px;   /* saiz lebih kurang iPhone */
+    height: auto;
+    border-radius: 20px;
+    margin-top: 20px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.25);
+    object-fit: cover;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    transition: 0.3s ease;
+}
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- PAGE 1 -->
+    <div data-role="page" id="home">
+
+        <div data-role="header" data-theme="b">
+            <h1>🎂 HAPPY BIRTHDAY NUR ALEEYA BATRISYA 🤍</h1>
+        </div>
+
+        <div class="hero">
+
+            <h2>Happy 19th Birthday 🎉</h2>
+
+            <p>
+                Today is all about you yaya 🤍
+            </p>
+
+            <img src="img/1.jpg"
+                 class="birthday-img">
+
+            <a href="#wishes" data-role="button" class="custom-btn">
+                Birthday Wishes 💌
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- PAGE 2 -->
+    <div data-role="page" id="wishes">
+
+        <div data-role="header" data-theme="b">
+            <a href="#home" data-icon="back">Back</a>
+            <h1>Birthday Wishes</h1>
+        </div>
+
+        <div class="card-box text-center">
+
+            <h2>💖 Happy Birthday Yaya Sayang 💖</h2>
+
+            <p>
+                Happy birthday yaya. Terima kasih sebab hadir dalam hidup zuzu. Zuzu appreciate gilak2 kedatangan yaya dalam hidup zuzu. Walaupun zuzu mengangolkan, menyusahkan, degil apa semua, yaya kena ingat, zuzu la yang salu layan yaya okay. Zuzu mok cakap yang zuzu sayang yaya gilak2. Zuzu mok berterima kasih juak sebab yaya sentiasa ada untuk zuzu, sik kira waktu senang atau susah. Zuzu harap yaya sentiasa happy, semoga yaya semakin istiqomah dalam melakukan kebaikan and jangan pernah berhenti untuk jadi bait kepada semua orang. 🤍🤍
+            </p>
+
+            <p>
+                May all your dreams come true one day, because you truly deserve every beautiful thing in this world. Having you in my life means more to me than words can ever explain.
+ ✨
+            </p>
+
+            <a href="#memory" data-role="button" class="custom-btn">
+                Our Memories 📸
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- PAGE 3 -->
+<div data-role="page" id="memory">
+
+    <div data-role="header" data-theme="b">
+        <a href="#wishes" data-icon="back">Back</a>
+        <h1>Memories</h1>
+    </div>
+
+    <div class="card-box text-center">
+
+        <h2> ZUYAYA 🤍🐻</h2>
+
+        <!-- SLIDER -->
+        <div id="memorySlider" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+             
+
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#memorySlider" data-bs-slide-to="0" class="active"></button>
+
+                <button type="button" data-bs-target="#memorySlider" data-bs-slide-to="1"></button>
+
+                <button type="button" data-bs-target="#memorySlider" data-bs-slide-to="2"></button>
+
+                <button type="button" data-bs-target="#memorySlider" data-bs-slide-to="3"></button>
+
+                <button type="button" data-bs-target="#memorySlider" data-bs-slide-to="4"></button>
+
+                
+            </div>
+
+            <!-- Images -->
+            <div class="carousel-inner">
+                
+
+                <div class="carousel-item active">
+                    <img src="img/2.jpg" class="memory-img d-block w-100">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img/3.jpg" class="memory-img d-block w-100">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img/4.jpg" class="memory-img d-block w-100">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img/5.jpg" class="memory-img d-block w-100">
+                </div>
+
+                <div class="carousel-item">
+                    <img src="img/6.jpg" class="memory-img d-block w-100">
+                </div>
+
+            </div>
+            
+
+            <!-- Button Prev -->
+            <button class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#memorySlider"
+                    data-bs-slide="prev">
+
+                <span class="carousel-control-prev-icon"></span>
+
+            </button>
+
+            <!-- Button Next -->
+            <button class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#memorySlider"
+                    data-bs-slide="next">
+
+                <span class="carousel-control-next-icon"></span>
+
+            </button>
+
+        </div>
+
+        <a href="#hope" data-role="button" class="custom-btn">
+            Next Page ✨
+        </a>
+
+    </div>
+
+</div>
+
+    <!-- PAGE 4 -->
+    <!-- PAGE 4 -->
+<div data-role="page" id="hope">
+
+    <div data-role="header" data-theme="b">
+        <a href="#memory" data-icon="back">Back</a>
+        <h1>Make A Wish 🎂</h1>
+    </div>
+
+    <div class="card-box text-center">
+
+        <h2>🎂 Blow The Candle 🎂</h2>
+
+        <!-- Cake -->
+        <div class="cake-container">
+
+            <!-- Candle -->
+            <div class="candle">
+                <div class="flame" id="flame"></div>
+            </div>
+
+            <!-- Cake -->
+            <div class="cake">
+                <div class="icing"></div>
+            </div>
+
+        </div>
+
+        <p class="mt-4">
+            Make your birthday wish and blow the candle ❤️
+        </p>
+
+        <!-- Button -->
+        <button class="btn custom-btn" onclick="blowCandle()">
+            Blow Candle 💨
+        </button>
+
+        <!-- Hidden Message -->
+        <div id="wishMessage" style="display:none; margin-top:20px;">
+
+            <h3>✨ Wish Granted ✨</h3>
+
+            <p>
+                I wish for all your dreams to come true, Yaya🤍. Even on your hardest days, I hope you always find reasons to be happy.
+                <br>
+                You are someone who deserves all the love in the world.
+            </p>
+
+        </div>
+
+        <a href="#closure" data-role="button" class="custom-btn">
+            Final Message 💌
+        </a>
+
+    </div>
+
+</div>
+
+    <!-- PAGE 5 -->
+    <div data-role="page" id="closure">
+
+        <div data-role="header" data-theme="b">
+            <a href="#hope" data-icon="back">Back</a>
+            <h1>YAYA</h1>
+        </div>
+
+        <div class="card-box text-center">
+
+            <h2> Thank You</h2>
+
+            <p>
+                Thank you for all the memories, the laughter, and every little moment we’ve shared together.  
+    They all mean more to me than words can explain.
+            </p>
+
+            <p>
+                 You are truly loved, always appreciated, and never forgotten🤍
+            </p>
+
+            <h3>🎂 Happy Birthday Once Again 🎂</h3>
+
+            <div class="image-card">
+    <img src="img/8.jpg" class="big-image">
+</div>
+
+            <a href="#home" data-role="button" class="custom-btn">
+                Back To Home 🏠
+            </a>
+
+
+
+        </div>
+
+        
+
+    </div>
+
+    <script>
+
+function blowCandle(){
+
+    document.getElementById("flame").style.display = "none";
+
+    document.getElementById("wishMessage").style.display = "block";
+
+}
+
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
